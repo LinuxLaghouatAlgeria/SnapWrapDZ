@@ -1,0 +1,11 @@
+build/
+tools/
+CMakeFiles/
+pyinstaller/
+main.spec
+*.AppImage
+*.deb
+*.rpm
+*.pkg.tar.zst
+*.snapwrapdz
+builder_log.txt
